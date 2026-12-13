@@ -1,9 +1,4 @@
-
---[[
-    VIDOR HUB
-    Script Update Notification
-    Dark Red Edition
-]]
+print("PLEASE SWITCH INTO THE NEW UI")
 
 local Players = game:GetService("Players")
 local TweenService = game:GetService("TweenService")
